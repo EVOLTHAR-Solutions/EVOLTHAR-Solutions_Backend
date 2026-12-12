@@ -1,0 +1,14 @@
+{
+  "name": "evolthar-solutions-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:vercel": "npx vercel dev",
+    "deploy": "npx vercel --prod"
+  }
+}
